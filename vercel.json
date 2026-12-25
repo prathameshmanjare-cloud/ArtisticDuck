@@ -9,6 +9,14 @@
       "destination": "/connect/index.html"
     },
     {
+      "source": "/signature",
+      "destination": "/signature/index.html"
+    },
+    {
+      "source": "/signature/",
+      "destination": "/signature/index.html"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }

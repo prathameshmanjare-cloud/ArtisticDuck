@@ -10,6 +10,7 @@ import { defineConfig } from 'vite'
 const connectRewrite = () => {
   const rewrite = (req, _res, next) => {
     if (req.url === '/connect' || req.url?.startsWith('/connect?')) req.url = req.url.replace('/connect', '/connect/')
+    if (req.url === '/signature' || req.url?.startsWith('/signature?')) req.url = req.url.replace('/signature', '/signature/')
     next()
   }
   return {
@@ -30,6 +31,7 @@ export default defineConfig({
       input: {
         main: fileURLToPath(new URL('./index.html', import.meta.url)),
         connect: fileURLToPath(new URL('./connect/index.html', import.meta.url)),
+        signature: fileURLToPath(new URL('./signature/index.html', import.meta.url)),
       },
     },
   },
