@@ -17,6 +17,14 @@
       "destination": "/signature/index.html"
     },
     {
+      "source": "/signature/rajas",
+      "destination": "/signature/rajas/index.html"
+    },
+    {
+      "source": "/signature/rajas/",
+      "destination": "/signature/rajas/index.html"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }
